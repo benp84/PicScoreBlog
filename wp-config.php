@@ -20,16 +20,16 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'bitnami_wordpress' );
+define( 'DB_NAME', 'picscore_blog_251217' );
 
 /** Database username */
-define( 'DB_USER', 'bn_wordpress' );
+define( 'DB_USER', 'picscore_wordpress_202512' );
 
 /** Database password */
-define( 'DB_PASSWORD', 'af945005723f786cf42facaa115dfbda7c8952161671254c31e9bfd4196c9c23' );
+define( 'DB_PASSWORD', 'c6n3ThaqWBFu' );
 
 /** Database hostname */
-define( 'DB_HOST', '127.0.0.1:3306' );
+define( 'DB_HOST', 'photofeeler-blog.c77lkggudyvq.us-east-1.rds.amazonaws.com' );
 
 /** Database charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8' );

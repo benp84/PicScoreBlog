@@ -1,1 +1,4 @@
+# Symlink on server: .spdx-wordpress.json
 .spdx-wordpress.json
+.idea
+.DS_Store
